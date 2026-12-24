@@ -1,0 +1,23 @@
+# Public checkout. New files need explicit review before tracking.
+*
+!*/
+!/.gitignore
+!/README.md
+!/install.sh
+!/os/ubuntu.sh
+!/os/tools.sh
+!/tests/check.sh
+!/tests/nvim.lua
+!/defaults/btop/btop.conf
+!/defaults/k9s/config.yaml
+!/packages/bob/.config/bob/config.toml
+!/packages/fzf/.config/fzf/fzf.zsh
+!/packages/kitty/.config/kitty/kitty.conf
+!/packages/kubectl/.config/kubectl/kubectl.zsh
+!/packages/nvim/.config/nvim/init.lua
+!/packages/nvim/.config/nvim/lua/lsp.lua
+!/packages/nvim/.config/nvim/nvim.version
+!/packages/nvim/.config/nvim/nvim-pack-lock.json
+!/packages/opencode/.config/opencode/opencode.json
+!/packages/tmux/.config/tmux/tmux.conf
+!/packages/zsh/.zshrc
